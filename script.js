@@ -1,0 +1,1 @@
+console.log("FRAIS Organic Store Loaded Successfully");

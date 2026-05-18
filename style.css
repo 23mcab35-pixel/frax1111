@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f7f3;
+}
+
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+  url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-size: 70px;
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.product-card {
+  transition: 0.4s;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  height: 300px;
+  object-fit: cover;
+}
+
+.about-section {
+  background: #efe7df;
+}
+
+footer {
+  font-size: 18px;
+}
